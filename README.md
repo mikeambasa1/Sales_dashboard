@@ -19,8 +19,8 @@ A small shop with three branches records every sale, but the records sit in rows
 
 ## What the dashboard shows
 
-![Overview page](overview.png)
-![Breakdown page](breakdown.png)
+![Overview page](Overview.png)
+![Breakdown page](Breakdown.png)
 
 **Overview page:** total revenue, total profit and profit margin, monthly revenue, and the top 5 products by revenue.
 
