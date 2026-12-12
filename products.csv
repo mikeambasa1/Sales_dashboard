@@ -1,0 +1,17 @@
+product_id,product_name,category,unit_cost,unit_price
+1,Maize Flour 2kg,Groceries,150,195
+2,Rice 2kg,Groceries,260,320
+3,Cooking Oil 1L,Groceries,260,330
+4,Sugar 2kg,Groceries,250,310
+5,Bread 400g,Bakery,50,65
+6,Milk 500ml,Dairy,50,65
+7,Eggs Tray (30),Dairy,380,450
+8,Soda 500ml,Drinks,40,60
+9,Bottled Water 1L,Drinks,30,50
+10,Juice 1L,Drinks,110,150
+11,Laundry Soap Bar,Household,60,90
+12,Detergent 1kg,Household,210,280
+13,Toothpaste,Personal Care,90,130
+14,Body Lotion 400ml,Personal Care,220,320
+15,Exercise Book (Pack of 5),Stationery,150,220
+16,Ballpoint Pens (Box),Stationery,100,160
